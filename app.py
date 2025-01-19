@@ -5,7 +5,7 @@ import networkx as nx
 import numpy as np
 from operator import itemgetter
 import math  # Import the math module
-import nx_app
+
 
 # Sidebar for selecting an option
 sidebar_option = st.sidebar.radio("Select an option", 
