@@ -52,6 +52,9 @@ def display_graph_properties(G):
 
 # Only display Basic: Properties when it is selected from the sidebar
 if sidebar_option == "Basic: Properties":
+    # Set the title for the page
+    st.title("Basic: Properties")
+
     # Add a radio button for selecting the graph type
     option = st.radio("Choose a graph type:", ("Default Example", "Create your own"))
 
