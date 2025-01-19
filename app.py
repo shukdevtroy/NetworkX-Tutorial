@@ -178,7 +178,7 @@ elif sidebar_option == "Basic: Simple graph":
 
     # Create your own graph
     elif option == "Create your own":
-        num_nodes = st.number_input("Number of nodes:", min_value=2, max_value=20, value=5)
+        # num_nodes = st.number_input("Number of nodes:", min_value=2, max_value=20, value=5)
         edges = []
         
         # Let the user define edges
@@ -225,7 +225,7 @@ elif sidebar_option == "Basic: Simple graph Directed":
 
     # Create your own directed graph
     elif option == "Create your own":
-        num_nodes = st.number_input("Number of nodes:", min_value=2, max_value=20, value=5)
+        # num_nodes = st.number_input("Number of nodes:", min_value=2, max_value=20, value=5)
         edges = []
         
         # Let the user define directed edges
