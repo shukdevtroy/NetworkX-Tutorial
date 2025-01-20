@@ -4,3 +4,4 @@ numpy==1.26.3
 scipy
 mayavi
 configobj
+pyqt5
