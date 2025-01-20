@@ -45,7 +45,12 @@ if sidebar_option == "Introductory Tutorial":
 
     # Display a logo or icon
     image = Image.open("1.png")  # Path to your image file
-    st.image(image, width=200)  # You can adjust the width as needed
+    st.image(image, use_container_width=True)  # You can adjust the width as needed
+
+    # Button to navigate to the external voice chat link
+    if st.button("Go to Sorting Simulator"):
+        st.write("Redirecting to Sorting Simulator...")  # You can customize this message
+        st.markdown(f'<a href="https://shukdevdatta123-sorting-visualization.hf.space" target="_blank">Go to Sorting Simulator</a>', unsafe_allow_html=True)
     
     # Add content descriptions
     descriptions = [
