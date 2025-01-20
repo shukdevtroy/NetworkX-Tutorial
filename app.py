@@ -48,7 +48,7 @@ def plot_cycle_detection(graph):
 
     # Display the graph
     plt.title("Cycle Detection in Directed Graph")
-    plt.show()
+    st.pyplot(plt)
 
 def algorithms_cycle_detection():
     st.title("Algorithms: Cycle Detection")
