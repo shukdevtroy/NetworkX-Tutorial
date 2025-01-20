@@ -90,7 +90,9 @@ if sidebar_option == "3D Drawing: Animations of 3D Rotation":
     # Display animation in Streamlit
     with st.spinner("Rendering animation..."):
         ani.save("animation.gif", writer="imagemagick")
-        st.image("animation.gif", caption="3D Graph Rotation", use_column_width=True)
+        st.image("animation.gif", caption="3D Graph Rotation", use_container_width=True)
+
+
 
 # Function to display Weighted Graph
 def display_weighted_graph():
