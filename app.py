@@ -63,7 +63,7 @@ if sidebar_option == "Introductory Tutorial":
     ]
     
     for title, desc in descriptions:
-        st.subheader(f"### {title}")
+        st.subheader(title)  # Removed the ### here
         st.write(desc)
         st.write("---")
 
