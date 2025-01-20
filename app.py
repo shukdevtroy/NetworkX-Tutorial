@@ -70,7 +70,7 @@ if sidebar_option == "Introductory Tutorial":
         # Get input array from user
         user_input = st.text_input("Enter the array elements separated by spaces:")
 
-        # Check if array input exists and the animation option is available
+        # Display the radio button after user input is entered
         if user_input:
             arr = list(map(int, user_input.split()))
 
