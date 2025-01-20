@@ -69,14 +69,15 @@ if sidebar_option == "Introductory Tutorial":
 
         # Get input array from user
         user_input = st.text_input("Enter the array elements separated by spaces:")
+        
         if user_input:
             arr = list(map(int, user_input.split()))
 
             # Ask the user if they want an animation
-            animate_option = st.radio("Do you want to see the animation?", ("Yes", "No"))
-            animate = animate_option == 'Yes'
-
+            animate_option = st.radio("Do you want to see the animation?", options=["Yes", "No"])
+            
             # Perform bubble sort and get the steps for animation
+            animate = animate_option == "Yes"
             sorted_array, steps = bubble_sort(arr, animate)
 
             # Display the sorted array
