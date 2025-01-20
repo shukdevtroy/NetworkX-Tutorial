@@ -28,6 +28,10 @@ sidebar_option = st.sidebar.radio("Select an option",
 # Display content when "Select an option" is chosen
 if sidebar_option == "Introductory Tutorial":
     st.title("Graph Visualization and Analysis Options")
+
+    # Display a logo or icon
+    image = Image.open("1.png")  # Path to your image file
+    st.image(image, width=200)  # You can adjust the width as needed
     
     # Add content descriptions
     descriptions = [
