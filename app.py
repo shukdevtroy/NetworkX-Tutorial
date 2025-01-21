@@ -11,6 +11,10 @@ from streamlit.components.v1 import html
 import matplotlib.colors as mpl
 from PIL import Image
 
+st.sidebar.markdown("""
+        ### Courtesy: [NetworkX](https://networkx.org/documentation/stable/index.html)
+    """)
+
 # Sidebar for selecting an option
 sidebar_option = st.sidebar.radio("Select an option", 
                                  ["Introductory Tutorial", "Basic: Properties", 
@@ -38,9 +42,9 @@ st.sidebar.markdown("""
         - **HuggingFace Profile**: [Click here to access the HuggingFace Profile](https://huggingface.co/shukdevdatta123)
     """)
 
-st.sidebar.markdown("""
-        ### Courtesy: [NetworkX](https://networkx.org/documentation/stable/index.html)
-    """)
+# st.sidebar.markdown("""
+#         ### Courtesy: [NetworkX](https://networkx.org/documentation/stable/index.html)
+#     """)
     
 
 # Display content when "Select an option" is chosen
