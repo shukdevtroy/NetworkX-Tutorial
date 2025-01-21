@@ -49,7 +49,7 @@ if sidebar_option == "Introductory Tutorial":
 
     # Display a logo or icon
     image = Image.open("1.png")  # Path to your image file
-    st.image(image, use_container_width=True)  # You can adjust the width as needed
+    st.image(image, width=400)  # You can adjust the width as needed
 
     # Button to navigate to the external voice chat link
     if st.button("Go to Sorting Simulator"):
