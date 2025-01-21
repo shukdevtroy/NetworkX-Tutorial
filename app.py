@@ -16,7 +16,7 @@ st.sidebar.markdown("""
     """)
 
 # Sidebar for selecting an option
-sidebar_option = st.sidebar.radio("Select an option", 
+sidebar_option = st.sidebar.radio("Select Tutorial", 
                                  ["Introductory Tutorial", "Basic: Properties", 
                                   "Basic: Read and write graphs", "Basic: Simple graph", 
                                   "Basic: Simple graph Directed", "Drawing: Custom Node Position",
