@@ -93,10 +93,15 @@ if sidebar_option == "Introductory Tutorial":
         ("Algorithms: Greedy Coloring", "Colors nodes so that no two adjacent nodes share the same color. For example, in exam scheduling, this ensures no two overlapping exams are assigned the same room.")
     ]
     
+    # for title, desc in descriptions:
+    #     st.subheader(title)  # Removed the ### here
+    #     st.write(desc)
+    #     st.write("---")
+
+    # Loop through the descriptions and create expanders
     for title, desc in descriptions:
-        st.subheader(title)  # Removed the ### here
-        st.write(desc)
-        st.write("---")
+        with st.expander(title):
+            st.write(desc)
 
 def plot_greedy_coloring(graph):
     # Apply greedy coloring
